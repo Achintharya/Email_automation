@@ -1,0 +1,22 @@
+Professional, concise, and personalized. The tone should be friendly yet business-appropriate. Emails should be structured with:
+
+1. A brief introduction of NexaThread
+2. A specific mention of the recipient company's work or achievements
+3. A clear value proposition explaining potential collaboration benefits in points
+4. A specific call to action (requesting a meeting, call, or response)
+5. Best Regards, The NexaThread team
+
+Keep emails under 200 words to respect the recipient's time. Avoid generic language and ensure each email feels tailored to the specific company.
+
+Example opening: "I'm reaching out from NexaThread because your innovative work in [specific area] aligns perfectly with our mission to [brief description]."
+
+Example closing: "Would you be available for a meeting or a call to explore how we might collaborate?"
+
+NexaThread Vendor’s Pitch:
+
+NexaThread is an AI-powered platform that helps fashion vendors increase visibility, reach targeted customers, and boost sales with minimal effort. By listing on NexaThread, vendors showcase their products to a broad audience, while benefiting from tools like buyer insights, smart pricing, and performance analytics—all without the need for large marketing or design teams.
+Our tools give you a serious competitive edge:
+Buyer behavior analytics to understand customer preferences
+Dynamic pricing suggestions to stay market-relevant
+Trending design insights based on real-time location and customer data
+Smart performance dashboards to identify and fix issues in your listings
